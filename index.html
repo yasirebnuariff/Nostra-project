@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nostra</title>
+  <link rel="stylesheet" href="./style.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!--  Top Banner -->
+
+  <h1 class="bg-gray-700 text-white p-3 text-center" id="signup-sec">
+    Sign up and <b>GET 20% OFF</b> for your first order
+    <span class="float-right pr-6 cursor-pointer"><b id="signup-bar">X</b></span>
+  </h1>
+
+  <!-- Navigation Bar -->
+  <nav class="h-16 bg-gray-100 flex justify-between items-center px-10"  >
+    <h1 class="text-xl font-bold">NOSTRA</h1>
+    <div class="links hidden gap-6 text-sm font-medium md:flex ">
+      <h1 class="cursor-pointer" id="nav-home">Home</h1>
+      <h1 class="cursor-pointer" id="nav-new-arrivals">New Arrival</h1>
+      <h1 class="cursor-pointer" id="nav-most-wanted">Most Wanted</h1>
+      <a href="collections.html"><h1 class="cursor-pointer">Collections</h1></a>
+     <a href="contact.html">  <h1 class="cursor-pointer">Contact Us</h1></a>
+    </div>
+    <!-- Toggle  -->
+    <div class="flex md:hidden" >
+      <i class="fa-solid fa-bars" onclick="slideBar()"></i>
+    </div>
+  </nav>
+  <!-- Toggle Cateogires -->
+
+   <div class="toggle-sec flex flex-col  py-10 px-4 bg-gray-900 w-52 fixed top-0 z-20 text-white gap-6 text-sm font-medium md:hidden" id="toggle-sec">
+      <h2 ><i class="fa-solid fa-xmark absolute top-6 left-44 " style="color: #e8f0fc;" id="toggle-sec" onclick="slideRemove()"></i></h2>
+    <h1 class="cursor-pointer" id="toggle-home">Home</h1>
+      <h1 class="cursor-pointer" id="toggle-new-arrivals">New Arrival</h1>
+      <h1 class="cursor-pointer " id="nav-most-wanted">Most Wanted</h1>
+      <a href="collections.html"><h1 class="cursor-pointer">Collections</h1></a>
+      <a href="contact.html"><h1 class="cursor-pointer">Contact Us</h1></a>
+    </div>
+
+
+  <!-- Image Slider  -->
+  <div class="relative overflow-hidden  Image-head mx-8 my-8 ">
+
+    <div class="image-slider  " id="slider-image">
+
+      <img src="images/image2.jpeg" alt="">
+      <img src="images/image1.jpeg" alt="">
+      <img src="images/image3.jpg" alt="">
+
+    </div>
+    <!-- Overlay text in image -->
+
+    <div class="overlay gap-y-5 left-0 top-0 w-full h-full banner-overlay">
+      <h1 class=" text-xl md:text-6xl font-bold text-white">Level up your style with our</h1>
+      <h2 class=" md:text-3xl font-bold text-white">Summer collections</h2>
+      <button class="text-sm p-1 md:p-1 rounded bg-white text-black mt-2 ">Shop Now <i
+          class="fa-solid fa-arrow-right"></i></button>
+    </div>
+
+    <!-- Arrow icon in Image -->
+    <i class="fa-solid fa-chevron-right text-4xl md:text-6xl absolute right-4 top-1/2 transform -translate-y-1/2 cursor-pointer text-white"
+      onclick="nextImages()"></i>
+    <i class="fa-solid fa-chevron-left text-4xl md:text-6xl absolute left-4 top-1/2 transform -translate-y-1/2 cursor-pointer text-white"
+      onclick="previousImages()"></i>
+  </div>
+  </div>
+
+  <!-- Brands -->
+  <h1 class="text-3xl font-bold mx-4 my-4 ">Brands</h1>
+
+  <div class="brand-head flex  flex-row flex-wrap justify-center mx-8 my-8  gap-x-40 gap-y-16 ">
+
+    <div class="flex flex-col items-center gap-y-2 ">
+
+      <svg role="img" class="w-16 h-16md:w-20 h-20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <title>Puma</title>
+        <path
+          d="M23.845 3.008c-.417-.533-1.146-.106-1.467.08-2.284 1.346-2.621 3.716-3.417 5.077-.626 1.09-1.652 1.89-2.58 1.952-.686.049-1.43-.084-2.168-.405-1.807-.781-2.78-1.792-3.017-1.97-.487-.37-4.23-4.015-7.28-4.164 0 0-.372-.75-.465-.763-.222-.025-.45.451-.616.501-.15.053-.413-.512-.565-.487-.153.02-.302.586-.6.877-.22.213-.486.2-.637.463-.052.096-.034.265-.093.42-.127.32-.551.354-.555.697 0 .381.357.454.669.72.248.212.265.362.554.461.258.088.632-.187.964-.088.277.081.543.14.602.423.054.256 0 .658-.34.613-.112-.015-.598-.174-1.198-.11-.725.077-1.553.309-1.634 1.11-.041.447.514.97 1.055.866.371-.071.196-.506.399-.716.267-.27 1.772.944 3.172.944.593 0 1.031-.15 1.467-.605.04-.029.093-.102.155-.11a.632.632 0 01.195.088c1.131.897 1.984 2.7 6.13 2.721.582.007 1.25.279 1.796.777.48.433.764 1.125 1.037 1.825.418 1.053 1.161 2.069 2.292 3.203.06.068.99.78 1.06.833.012.01.084.167.053.255-.02.69-.123 2.67 1.365 2.753.366.02.275-.231.275-.41-.005-.341-.065-.685.113-1.04.253-.478-.526-.709-.509-1.756.019-.784-.645-.651-.984-1.25-.19-.343-.368-.532-.35-.946.073-2.38-.517-3.948-.805-4.327-.227-.294-.423-.403-.207-.54 1.24-.815 1.525-1.574 1.525-1.574.66-1.541 1.256-2.945 2.075-3.57.166-.12.589-.44.852-.56.763-.362 1.173-.578 1.388-.788.356-.337.635-1.053.294-1.48z" />
+      </svg>
+      <span class="text-2xl font-bold">Puma</span>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-2 ">
+      <svg role="img" class="h-16 w-16md:h-20 w-20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <title>Adidas</title>
+        <path
+          d="m24 19.535-8.697-15.07-4.659 2.687 7.145 12.383Zm-8.287 0L9.969 9.59 5.31 12.277l4.192 7.258ZM4.658 14.723l2.776 4.812H1.223L0 17.41Z" />
+      </svg>
+      <span class="text-2xl font-bold">Adidas</span>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-2 ">
+
+      <svg role="img" class="h-16 w-16md:h-20 w-20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <title>Overleaf</title>
+        <path
+          d="M22.3515.7484C19.1109-.5101 7.365-.982 7.3452 6.0266c-3.4272 2.194-5.6967 5.768-5.6967 9.598a8.373 8.373 0 0 0 13.1225 6.898 8.373 8.373 0 0 0-1.7668-14.7194c-.6062-.2339-1.9234-.6481-2.9753-.559-1.5007.9544-3.3308 2.9155-4.1949 4.8693 2.5894-3.082 7.5046-2.425 9.1937 1.2287 1.6892 3.6538-.9944 7.8237-5.0198 7.7998a5.4995 5.4995 0 0 1-4.1949-1.9328c-1.485-1.7483-1.8678-3.6444-1.5615-5.4975 1.057-6.4947 8.759-10.1894 14.486-11.6094-1.8677.989-5.2373 2.6134-7.5948 4.3837C18.015 9.1382 19.1308 3.345 22.3515.7484z" />
+      </svg>
+      <span class="text-2xl font-bold ">Overleaf</span>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-2 ">
+      <svg role="img" class="h-16 w-16md:h-20 w-20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <title>H&amp;M</title>
+        <path
+          d="M16.866 4.565c.871-.429 1.303-.372 1.313.061.012.565-.071 1.313-.131 1.857-.323 2.947-.864 5.356-.906 8.383 1.424-3.686 2.619-6.248 4.156-9.403.488-1.004.799-.818 1.2-.996 1.563-.695 1.622-.268 1.417.581-.758 3.15-2.695 13.068-2.992 14.595-.086.442-.566.255-.691.082-.556-.769-1.183-.781-1.112-1.293.348-2.546 1.603-8.934 1.93-10.439-1.669 3.42-3.398 7.694-4.286 10.118-.189.515-.531.477-.745.1-.3-.529-.883-.799-.979-1.424-.306-1.987.348-5.776.439-8.172-.908 2.618-2.433 7.701-3.101 9.997-.276.95-1.193.795-.949-.131 1.015-3.854 3.201-10.67 4.148-13.121.222-.576.805-.556 1.289-.795Zm-5.535-.474c.276.067.254.393.085.838-.499 1.314-1.19 3.04-1.981 5.076.497-.057.767-.076.767-.076.713-.088.846.269.645.648-.16.303-.353.101-1.02 1.096-.376.561-.99.709-1.332.784-.821 2.175-1.702 4.602-2.557 7.188-.125.377-.489.295-.598.142-.402-.562-.698-.58-1.01-1.034-.037-.074-.11-.173-.066-.354.229-.936.837-2.859 1.762-5.392-1.165.253-2.426.524-2.947.645-.624 1.651-1.234 3.308-1.811 4.944-.358 1.015-1.29.819-.963-.141.521-1.528 1.096-3.115 1.673-4.654-.646-.069-.864-.525-1.225-.906-.139-.147-.443-.126-.592-.332-.267-.371-.241-.536.377-.714.806-.233 1.617-.449 2.432-.649 1.044-2.694 1.987-5.006 2.49-6.239.388-.951 1.387-.862 1.008.075-.772 1.906-1.563 3.885-2.344 5.893.963-.217 1.931-.409 2.904-.576.713-1.831 1.462-3.648 2.247-5.449.055-.126.215-.304.381-.332.525-.09 1.379-.552 1.675-.481ZM9.543 16.426c.082-.05.163-.111.244-.178-.062-.183-.123-.366-.183-.55-.061.078-.12.157-.179.237-.349.479-.142.65.118.491Zm.465-2.275c.433-.489-.423-.693-.226.054.011.042.025.092.04.146.063-.065.125-.132.186-.2Zm.45 1.473c.429-.372.838-.003.414.624a6.955 6.955 0 0 1-.307.424c.045.128.091.255.14.381.219.562-.357.703-.542.237a7.29 7.29 0 0 1-.05-.129c-.35.31-.754.505-1.186.37-.711-.221-.892-1.222-.228-1.993.266-.309.466-.524.634-.695-.041-.133-.081-.267-.118-.401-.087-.312-.164-.675.148-1.046.586-.695 1.945-.078 1.257.992-.165.258-.359.501-.561.748.07.221.14.441.212.661.061-.06.123-.117.187-.173Z" />
+      </svg>
+      <span class="text-2xl font-bold ">H&M</span>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-2 ">
+      <svg role="img" class="h-16 w-16md:h-20 w-20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <title>Otto</title>
+        <path
+          d="M20.893 7.95c-1.195 0-2.168.37-2.855 1.132.097-.265.149-.588.156-.968h-4.191c-.914 0-1.437.402-1.796 1.437l.185-1.437H8.157c-.775 0-1.307.37-1.5 1.096-.524-.84-1.457-1.26-2.636-1.26C1.779 7.95.32 9.246.059 12.01l-.033.35c-.228 2.47 1.067 3.69 3.08 3.69 2.243 0 3.702-1.307 3.963-4.072l.033-.348c.059-.634.015-1.185-.114-1.655h1.899l-.545 4.66c-.108.925.392 1.35 1.23 1.35.512 0 .686-.034.882-.066l.675-5.944h2.21l-.544 4.66c-.11.925.392 1.35 1.23 1.35.511 0 .685-.034.881-.066l.675-5.944h1.089c.376 0 .68-.087.915-.26-.342.604-.566 1.366-.654 2.296l-.032.348c-.229 2.471 1.066 3.69 3.08 3.69 2.243 0 3.701-1.306 3.962-4.07l.033-.349c.229-2.46-1.067-3.68-3.08-3.68zM4.86 11.477l-.022.262c-.152 1.872-.762 2.449-1.513 2.449-.675 0-1.153-.457-1.055-1.676l.021-.272c.153-1.862.762-2.45 1.513-2.45.664 0 1.154.468 1.056 1.687zm16.873 0-.022.262c-.153 1.872-.762 2.449-1.513 2.449-.675 0-1.154-.457-1.056-1.676l.022-.272c.152-1.862.762-2.45 1.513-2.45.664 0 1.154.468 1.056 1.687z" />
+      </svg>
+      <span class="text-2xl font-bold ">Otto</span>
+    </div>
+
+    <div class="flex flex-col items-center gap-y-2">
+      <svg role="img" class="h-16 w-16md:h-20 w-20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <title>Behance</title>
+        <path
+          d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z" />
+      </svg>
+      <span class="text-2xl font-bold">Behance</span>
+    </div>
+
+
+  </div>
+
+
+  <!-- customer Experience -->
+
+
+  <div id="customer_experience" class=" hidden md:flex justify-between items-center">
+    <h1 class="text-3xl mx-8 my-8"><b>We Provide Best <br>Customer Experiences </b></h1>
+    <h1 class="mx-10 my-10 text-xl ">||We ensure that our customer have the best shopping experience</h1>
+  </div>
+
+
+  <!-- box sections  -->
+
+  <div id="boxSection" class="flex flex-col gap-y-8  md:flex-row gap-24  mx-8 my-8 ">
+
+    <!-- box 1 -->
+
+    <div class="h-48 w-96 bg-gray-200 text-center text-2xl py-10">
+
+      <h1><i class="fa-regular fa-circle-check fa-2xl"></i></h1>
+      <h1 class="text-xl pt-3"><b>Organic Products</b></h1>
+      <h1 class="text-sm font-medium pt-1">Lorem ipsum dolor sit amet consectetur adipisicing </h1>
+
+
+    </div>
+
+    <!-- box 2 -->
+
+    <div class="h-48 w-96 bg-gray-200 text-center text-2xl py-10">
+      <h1><i class="fa-regular fa-face-smile fa-2xl"></i></h1>
+      <h1 class="text-xl pt-3"><b>Satisfication Guarantee</b></h1>
+      <h1 class="text-sm font-medium pt-1">Lorem ipsum dolor sit amet consectetur adipisicing </h1>
+
+
+    </div>
+
+    <!-- box 3 -->
+
+    <div class="h-48 w-96 bg-gray-200 text-center text-2xl py-10">
+
+      <h1><i class="fa-solid fa-broom fa-2xl"></i></h1>
+      <h1 class="text-xl pt-3"><b>New Arrival Everyday</b></h1>
+      <h1 class="text-sm font-medium pt-1">Lorem ipsum dolor sit amet consectetur adipisicing </h1>
+
+    </div>
+
+    <!-- box 4 -->
+
+    <div class="h-48 w-96 bg-gray-200 text-center text-2xl py-10">
+
+      <h1><i class="fa-solid fa-truck-fast fa-2xl"></i></h1>
+      <h1 class="text-xl pt-3"><b>Fast & Free Shipping</b></h1>
+      <h1 class="text-sm font-medium pt-1">Lorem ipsum dolor sit amet consectetur adipisicing </h1>
+
+    </div>
+  </div>
+
+  <!-- Arrivals Section -->
+
+  <h1 class="text-3xl mx-8 my-8" id="new-arrivals"><b>New Arrivals </b></h1>
+
+  <div class="new-arrivals flex  flex-wrap gap-x-24 gap-y-8 mx-8">
+
+    <div class="shirt1 ">
+      <img src="./images/shirt1.jpg" alt="" class="h-52">
+      <button class="bg-white text-black z-10">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      <div class=" layout w-40 h-52 rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt7.jpg" alt="" class="h-52">
+      <button class="bg-white text-black z-10">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      <div class=" layout w-40 h-52 rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt2.jpg" alt="" class="h-52">
+      <button class="bg-white text-black z-10 ">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      <div class=" layout w-40 h-52  rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt13.jpg" alt="" class="h-52">
+      <button class="bg-white text-black z-10">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      <div class=" layout w-40 h-52 rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt4.jpg" alt="" class="h-52">
+      <button class="bg-white text-black z-10">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      <div class=" layout w-40 h-52 rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt8.jpg" alt="" class="h-52">
+      <button class="bg-white text-black z-10">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+      <div class=" layout w-40 h-52 rounded "></div>
+    </div>
+
+  </div>
+
+  <!-- Most wanted -->
+
+  <h1 class=" hidden md:block text-3xl mx-8 my-8" id="most-wanted"><b>Most Wanted</b></h1>
+
+  <div class="hidden md:flex new-arrivals  flex-wrap gap-x-24 gap-y-8 mx-8">
+
+    <div class="shirt1 ">
+      <img src="./images/shirt1.jpg" alt="" class="h-52">
+      <span class=" text-white bg-red-500 px-4 rounded py-1  font-bold z-10">Sale</span>
+      <i class="fa-regular fa-heart text-3xl hearts"></i>
+      <div class=" layout w-40 h-52 rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt8.jpg" alt="" class="h-52">
+      <span class=" text-white bg-red-500 px-4 rounded py-1  font-bold z-10">Sale</span>
+      <i class="fa-regular fa-heart text-3xl hearts"></i>
+      <div class=" layout w-40 h-52 rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt4.jpg" alt="" class="h-52">
+      <span class=" text-white bg-red-500 px-4 rounded py-1  font-bold z-10">Sale</span>
+      <i class="fa-regular fa-heart text-3xl hearts"></i>
+      <div class=" layout w-40 h-52  rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt13.jpg" alt="" class="h-52">
+      <span class=" text-white bg-red-500 px-4 rounded py-1  font-bold z-10">Sale</span>
+      <i class="fa-regular fa-heart text-3xl hearts"></i>
+      <div class=" layout w-40 h-52 rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt2.jpg" alt="" class="h-52">
+      <span class=" text-white bg-red-500 px-4 rounded py-1  font-bold z-10">Sale</span>
+      <i class="fa-regular fa-heart text-3xl hearts"></i>
+      <div class=" layout w-40 h-52 rounded"></div>
+    </div>
+
+    <div class="shirt1">
+      <img src="./images/shirt11.jpg" alt="" class="h-52">
+      <span class=" text-white bg-red-500 px-4 rounded py-1  font-bold z-10">Sale</span>
+      <i class="fa-regular fa-heart text-3xl hearts"></i>
+      <div class=" layout w-40 h-52 rounded "></div>
+    </div>
+  </div>
+
+  <!-- Advertisment section -->
+
+  <div class="hidden md:flex justify-around items-center my-16 bg-gray-800 py-5 px-4 mx-8 rounded ">
+
+    <div>
+      <img src="./images/image4.jpg" alt="" style="height: 300px; width:500px;" class="h-84 w-96 rounded">
+    </div>
+
+    <div>
+      <h1 class="text-5xl text-white font-bold">Limited Offer</h1>
+      <h2 class="text-3xl text-white font-bold my-2">35% OFF on this for the first 20 customers</h2>
+      <button class="bg-white px-3 py-1 rounded my-2 ">Shop Now <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </div>
+
+  <!-- news letter section -->
+
+  <div class="flex letter-sec  flex-col justify-center items-center ">
+    <h1 class=" text-xl mt-8 md:text-3xl font-bold">Join our News Letter</h1>
+    <h2 class="hidden md:text-xl py-1 ">signup for email newspaper to get exclusive discounts,updates,and more</h2>
+    <h2 class=" text-lg md:hiddentext-xl py-1 ">signup for email newspaper to get exclusive discounts</h2>
+    <input type="text" name="" id="" class="">
+    <button class="bg-gray-900 text-white py-1 px-2 my-5 rounded">Subscribe <i class="fa-solid fa-arrow-right"></i> </button>
+  </div>
+
+  <!-- Footer section -->
+  
+  <footer class="bg-gray-900 text-white  h-64 rounded">
+    <div class="px-8 py-8 ">
+    <h1 class=" text-lg md:text-3xl font-bold">Nostra</h1>
+    <h3 class="text-sm md:text-lg py-2">The standard chunk of Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis dolore porro corporis, libero quos quis? Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet.</h3>
+    </div>
+    <div class="flex px-8 gap-x-5">
+      
+      <a href="https://www.instagram.com/_yasir_ibn_ariff_?igsh=ZDBmbng1dDJqeXV1&utm_source=ig_contact_invite"><i class="fa-brands fa-instagram text-2xl"></i></a>
+      <a href="https://www.linkedin.com/in/yasir-ebnu-ariff-m-b172022bb"><i class="fa-brands fa-linkedin text-2xl"></i></a>
+      <a href=""><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+    </div>
+    <h1 class="px-8 py-3">@ 2025 Nostra.com</h1>
+  </footer>
+
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

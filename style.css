@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.image-slider{
+    height:600px;
+    width: 100%;
+
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    border-radius:5px;
+    
+}
+.image-slider img{
+    flex: 0 0 100%;
+    
+}
+.overlay
+{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;  
+}
+.banner-overlay{
+    background-color: rgba(0, 0, 0, 0.75);
+
+}
+.shirt1{
+    position: relative;
+
+}
+.shirt1 button{
+    position: absolute;
+    top: 50%;
+    left:22%
+    
+    
+}
+.layout{
+    background-color: black;
+    opacity: 10%;
+    z-index: 10px;
+    position: absolute;
+    left:0;
+    top:0;
+ 
+}
+.shirt1 span{
+    position: absolute;
+    top:3%;
+    left:3%;  
+}
+.hearts{
+    position: absolute;
+    top:83%;
+left:75%;
+;}
+
+.new-arrivals{
+    white-space: nowrap;
+    overflow-x: auto;
+}
+.letter-sec input{
+    border-color: black;
+    width: 50%;
+    border: 2px solid;
+    outline: none;
+    margin-top:5px;
+}
+
+/* collections sections */
+.shirt-collections
+{
+ position: relative;
+ left:30%;
+ bottom:450px
+}
+.search-func{
+    width:1150px;
+    border:solid 1px;
+    outline: none;
+    border-radius: 3px;
+}
+.links h1:hover{
+ 
+ text-decoration: underline;
+ 
+}
+
+/* Conctact section styling */
+
+
+
+
+
+
+
+@media (max-width:600px)
+{
+    .image-slider{
+        height: 200px;
+        
+    }
+    .search-func{
+        width:270px
+    }
+     .toggle-sec{
+        height: 100%;
+        left:-50%;
+        transition:0.4s;
+     }
+    .toggle-sec h1:hover{
+ 
+   text-decoration: underline;
+    }
+    .toggle-sec1{
+        left:0
+    }
+    
+ 
+
+  
+ 
+}
+       
+

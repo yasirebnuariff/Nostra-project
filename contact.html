@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra Contact</title>
+     <link rel="stylesheet" href="./style.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+  <style>
+    *{
+        padding: 0;
+        margin: 0;
+        
+    }
+  </style>
+</head>
+</head>
+<body>
+
+   <h1 class="bg-gray-700 text-white p-3 text-center" id="signup-sec">
+    Sign up and <b>GET 20% OFF</b> for your first order
+    <span class="float-right pr-6 cursor-pointer"><b id="signup-bar">X</b></span>
+  </h1>
+    
+  <!-- Navigation Bar -->
+  <nav class="h-16 bg-gray-100 flex justify-between items-center px-10"  >
+    <h1 class="text-xl font-bold">NOSTRA</h1>
+    <div class="links hidden gap-6 text-sm font-medium md:flex ">
+      <a href="index.html"><h1 class="cursor-pointer" id="nav-home">Home</h1></a>
+      <a href="index.html"><h1 class="cursor-pointer" id="nav-new-arrivals">New Arrival</h1></a>
+      <a href="index.html"> <h1 class="cursor-pointer" id="nav-most-wanted">Most Wanted</h1></a>
+      <a href="collections.html"><h1 class="cursor-pointer">Collections</h1></a>
+      <h1 class="cursor-pointer">Contact Us</h1>
+    </div>
+    <!-- Toggle  -->
+    <div class="flex md:hidden" >
+      <i class="fa-solid fa-bars" onclick="slideBar()"></i>
+    </div>
+  </nav>
+  <!-- Toggle Cateogires -->
+
+   <div class="toggle-sec flex flex-col  py-10 px-4 bg-gray-900 w-52 fixed top-0 z-20 text-white gap-6 text-sm font-medium md:hidden" id="toggle-sec">
+      <h2 ><i class="fa-solid fa-xmark absolute top-6 left-44 " style="color: #e8f0fc;" id="toggle-sec" onclick="slideRemove()"></i></h2>
+   <a href="index.html"> <h1 class="cursor-pointer" id="toggle-home">Home</h1>
+     <a href="index.html"> <h1 class="cursor-pointer" id="toggle-new-arrivals">New Arrival</h1></a>
+      <a href="index.html"><h1 class="cursor-pointer " id="nav-most-wanted">Most Wanted</h1></a>
+      <a href="collections.html"><h1 class="cursor-pointer">Collections</h1></a>
+      <h1 class="cursor-pointer">Contact Us</h1>
+    </div>
+
+     <section class="bg-gray-900 dark:bg-gray-900 my-16 mx-8 rounded">
+        <div class="py-8 lg:py-16 px-4 mx-auto max-w-screen-md">
+            <h2 class="mb-4 text-4xl tracking-tight font-extrabold text-center text-white dark:text-white">Contact Us</h2>
+            <p class="mb-8 lg:mb-16 font-light text-center text-white dark:text-gray-400 sm:text-xl">Got a technical issue? Want to send feedback about a beta feature? Need details about our Business plan? Let us know.</p>
+            <form action="#" class="space-y-8">
+                <div>
+                    <label for="email" class="block mb-2 text-sm font-medium text-gray-900 dark:text-gray-300">Your email</label>
+                    <input type="email" id="email" class="shadow-sm bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-500 focus:border-primary-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-primary-500 dark:focus:border-primary-500 dark:shadow-sm-light" placeholder="name@flowbite.com" required>
+                </div>
+                <div>
+                    <label for="subject" class="block mb-2 text-sm font-medium text-gray-900 dark:text-gray-300">Subject</label>
+                    <input type="text" id="subject" class="block p-3 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 shadow-sm focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-primary-500 dark:focus:border-primary-500 dark:shadow-sm-light" placeholder="Let us know how we can help you" required>
+                </div>
+                <div class="sm:col-span-2">
+                    <label for="message" class="block mb-2 text-sm font-medium text-gray-900 dark:text-gray-400">Your message</label>
+                    <textarea id="message" rows="6" class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg shadow-sm border border-gray-300 focus:ring-primary-500 focus:border-primary-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-primary-500 dark:focus:border-primary-500" placeholder="Leave a comment..."></textarea>
+                </div>
+                <button type="submit" class="py-3 px-5 text-sm font-medium text-center text-white rounded-lg bg-gray-700 sm:w-fit hover:bg-primary-800 focus:ring-4 focus:outline-none focus:ring-primary-300 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800">Send message</button>
+            </form>
+        </div>
+      </section>
+
+
+     <!-- Footer section -->
+  
+  <footer class="bg-gray-900 text-white  h-64 rounded ">
+    <div class="px-8 py-8 ">
+    <h1 class=" text-lg md:text-3xl font-bold">Nostra</h1>
+    <h3 class="text-sm md:text-lg py-2">The standard chunk of Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis dolore porro corporis, libero quos quis? Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet.</h3>
+    </div>
+    <div class="flex px-8 gap-x-5">
+      
+      <a href="https://www.instagram.com/_yasir_ibn_ariff_?igsh=ZDBmbng1dDJqeXV1&utm_source=ig_contact_invite"><i class="fa-brands fa-instagram text-2xl"></i></a>
+      <a href="https://www.linkedin.com/in/yasir-ebnu-ariff-m-b172022bb"><i class="fa-brands fa-linkedin text-2xl"></i></a>
+      <a href=""><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+    </div>
+    <h1 class="px-8 py-3">@ 2025 Nostra.com</h1>
+  </footer>
+
+  <script>
+// signup
+    var signup = document.getElementById("signup-bar")
+    var signUpSec = document.getElementById("signup-sec")
+    signup.addEventListener("click",function()
+  {
+    signUpSec.style.display="none"
+  })
+
+    // Toggle Section
+  var toggleSec = document.getElementById("toggle-sec");
+  
+  function slideBar()
+  {
+   toggleSec.classList.add("toggle-sec1")
+  
+  }
+  function slideRemove()
+  {
+     toggleSec.classList.remove("toggle-sec1")
+  }
+  </script>
+</body>
+</html>

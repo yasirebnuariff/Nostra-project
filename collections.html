@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra collections</title>
+    <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+
+    <!-- Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+
+     <h1 class="bg-gray-700 text-white p-3 text-center" id="signup-sec">
+    Sign up and <b>GET 20% OFF</b> for your first order
+    <span class="float-right pr-6 cursor-pointer"><b id="signup-bar">X</b></span>
+  </h1>
+ <!-- Navigation Bar -->
+  <nav class="h-16 bg-gray-100 flex justify-between items-center px-10 ">
+    <h1 class="text-xl font-bold">NOSTRA</h1>
+    <div class="links hidden gap-6 text-sm font-medium md:flex  ">
+     <a href="./index.html"><h1 class="cursor-pointer" >Home</h1></a> 
+     <a href="./index.html"> <h1 class="cursor-pointer" id="nav-new-arrivals">New Arrival</h1></a>
+     <a href="./index.html"><h1 class="cursor-pointer" id="nav-most-wanted">Most Wanted</h1></a>
+       <h1 class="cursor-pointer">Collections</h1>
+      <a href="contact.html"><h1 class="cursor-pointer">Contact Us</h1></a>
+    </div>
+    <!-- Toggle  -->
+    <div class="flex md:hidden">
+       <i class="fa-solid fa-bars " onclick="slideBar()"></i>
+    </div>
+  </nav>
+
+   <!-- Toggle Cateogires -->
+
+   <div class="toggle-sec flex flex-col  py-10 px-4 bg-gray-900 w-52 fixed top-0 z-20 text-white gap-6 text-sm font-medium md:hidden" id="toggle-sec">
+      <h2 ><i class="fa-solid fa-xmark absolute top-6 left-44 " style="color: #e8f0fc;" id="toggle-sec" onclick="slideRemove()"></i></h2>
+     <a href="index.html"> <h1 class="cursor-pointer" id="toggle-home">Home</h1></a>
+      <a href="index.html"><h1 class="cursor-pointer" id="toggle-new-arrivals">New Arrival</h1></a>
+      <a href="index.html"><h1 class="cursor-pointer " id="nav-most-wanted">Most Wanted</h1></a>
+      <a href="collections.html"><h1 class="cursor-pointer">Collections</h1></a>
+      <a href="contact.html"><h1 class="cursor-pointer">Contact Us</h1></a>
+    </div>
+
+
+
+
+
+  <!-- -->
+ <div class="flex ">
+  <div class="inline-block " style="border-right:solid 1px; margin-top:50px ">
+
+    <h1 class="text-xl font-bold mx-5 mb-4  md:text-3xl mx-10">Occasions</h1>
+    <div class="mx-5 flex-col md:text-2xl mx-10">
+      <input type="checkbox" name="redcheck" id="" value="Summer" class="my-2 md:my-5">Summmer <br>
+      <input type="checkbox" name="redcheck" id="" value="party" class="my-2 md:my-5">Party <br>
+      <input type="checkbox" name="redcheck" id="" value="Beach" class="my-2 md:my-5">Beach 
+    </div>
+    <h1 class="text-xl font-bold mx-5 my-4 md:text-3xl mx-10">Colors</h1>
+
+    <div class="mx-5 flex-col md:text-2xl mx-10 ">
+      <input type="checkbox" name="redcheck" id="" value="red" class="my-2 md:my-5">Red <br>
+      <input type="checkbox" name="redcheck" id="" value="blue" class="my-2 md:my-5">Blue <br>
+      <input type="checkbox" name="redcheck" id="" value="green" class="my-2 md:my-5">Green  <br>
+      <input type="checkbox" name="redcheck" id="" value="black" class="my-2 md:my-5">Black <br>
+    </div> 
+  </div>
+
+  <!-- Search function -->
+   
+ 
+  <!-- shirt -->
+   <div class=" mx-4 my-8 flex  flex-row flex-wrap gap-x-16 md:ml-24" id="shirt-products">
+    <div class="flex flex-row">
+      <input type="text" name="" id="search-shirts" placeholder="Search Anything..." class="search-func" style="border:solid 1px;  ">
+    </div>
+   <div class=" flex flex-col items-center  ">
+    <img src="images/shirt1.jpg" alt="" class="h-40 md:h-80">
+    <h1 class="text-lg md:text-2xl font-bold ">Floral party Shirt</h1>
+    <h2>$450</h2>
+   </div>
+
+   <div class="flex flex-col items-center">
+    <img src="images/shirt2.jpg" alt="" class="h-40 md:h-80">
+    <h1 class="text-lg md:text-2xl font-bold "> Green looks </h1>
+    <h2>$650</h2>
+   </div>
+   <div class="flex flex-col items-center">
+    <img src="images/shirt11.jpg" alt="" class="h-40 md:h-80">
+    <h1 class="text-lg md:text-2xl font-bold ">Plain Blue</h1>
+    <h2>$280</h2>
+   </div>
+    <div class="flex flex-col items-center">
+    <img src="images/shirt5.jpg" alt="" class="h-40 md:h-80">
+    <h1 class=" text-lg md:text-2xl font-bold ">Beach Shirt</h1>
+    <h2>$500</h2>
+   </div>
+    <div class="flex flex-col items-center">
+    <img src="images/shirt13.jpg" alt="" class="h-40 md:h-80">
+    <h1 class="text-lg  md:text-2xl font-bold "> Summer Lavender </h1>
+    <h2>$600</h2>
+   </div>
+    <div class="flex flex-col items-center">
+    <img src="images/shirt7.jpg" alt="" class="h-40 md:h-80">
+    <h1 class="text-lg md:text-2xl font-bold ">Popcorn </h1>
+    <h2>$450</h2>
+   </div>
+   <div class="flex flex-col items-center">
+    <img src="images/shirt4.jpg" alt="" class="h-40 md:h-80">
+    <h1 class="text-lg md:text-2xl font-bold ">Red Flower </h1>
+    <h2>$550</h2>
+   </div>
+    <div class="flex flex-col items-center">
+    <img src="images/shirt8.jpg" alt="" class="h-40 md:h-80">
+    <h1 class="text-lg md:text-2xl font-bold ">Black</h1>
+    <h2>$300</h2>
+   </div>
+   </div>
+  </div>
+
+  
+    <!-- Footer section -->
+  
+  <footer class="bg-gray-900 text-white mt-3 h-64 ">
+    <div class="px-8 py-8 ">
+    <h1 class=" text-lg md:text-3xl font-bold">Nostra</h1>
+    <h3 class="text-sm md:text-lg py-2">The standard chunk of Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis dolore porro corporis, libero quos quis? Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet.</h3>
+    </div>
+    <div class="flex px-8 gap-x-5">
+      
+      <a href="https://www.instagram.com/_yasir_ibn_ariff_?igsh=ZDBmbng1dDJqeXV1&utm_source=ig_contact_invite"><i class="fa-brands fa-instagram text-2xl"></i></a>
+      <a href="https://www.linkedin.com/in/yasir-ebnu-ariff-m-b172022bb"><i class="fa-brands fa-linkedin text-2xl"></i></a>
+      <a href=""><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+    </div>
+    <h1 class="px-8 py-3">@ 2025 Nostra.com</h1>
+  </footer>
+ 
+  <script src="collection.js">
+  </script>
+    
+</body>
+</html>
